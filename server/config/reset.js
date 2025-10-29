@@ -1,5 +1,4 @@
 import { pool } from './database.js'
-import './dotenv.js'
 import { fileURLToPath } from 'url'
 import path, { dirname } from 'path'
 import fs from 'fs'
@@ -33,7 +32,7 @@ const createTripsTable = async () => {
 }
 
 const seedTripsTable = async () => {
-//   await createTripsTable()
+  await createTripsTable()
 
   tripsData.forEach((trip) => {
     const insertQuery = {
